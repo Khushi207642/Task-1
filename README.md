@@ -5,7 +5,7 @@ This project is a Python-based File Integrity Checker that verifies whether a fi
 
 ## Technologies Used
 - Python
-- hashlin
+- hashlib
 
 ## How to Run
 1. Download the project files
